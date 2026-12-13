@@ -8,7 +8,7 @@ SQL analysis of 1,000 students' exam scores in PostgreSQL. Compares scores acros
 ## Dataset
 - File: `[data/StudentsPerformance.csv](https://www.kaggle.com/datasets/spscientist/students-performance-in-exams)` (1,000 rows)
 - Columns: gender, race/ethnicity, parental level of education, lunch, test preparation course, math / reading / writing scores.
-- Source: public Kaggle dataset "Students Performance in Exams".
+- Source: public Kaggle dataset "Students Performance in Exams" https://www.kaggle.com/datasets/spscientist/students-performance-in-exams
 
 ## SQL concepts used
 `GROUP BY`, aggregates (`AVG`, `MIN`, `MAX`, `STDDEV`, `COUNT`), `CASE` for grade bands, window function `RANK() OVER`, and cross-tab comparisons.
